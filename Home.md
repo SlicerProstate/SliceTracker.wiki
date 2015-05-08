@@ -4,7 +4,7 @@ This is the RegBx wiki
 * ENH: Set icon paths relative
 * ENH: Add Icons to cmake file
 * ADD: Visualization modes in evaluation section √
-* ADD: show PREOP + INTRAOP slice annotations √
+* ADD: show PREOP + INTRAOP slice annotations (1/2 √)
 * ADD: Log-Feature
 * ADD: Label Segmentation Mode
 * ENH: Set Proper Color Table

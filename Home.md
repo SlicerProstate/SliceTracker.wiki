@@ -1,18 +1,19 @@
 This is the RegBx wiki
 
-# Remaining TODOS
+## Remaining TODOS
 
-* Add Visualization modes √
-* show PREOP + INTRAOP slice annotations √
-* Add Log-Feature
-* Add Label Segmentation Mode
-* Set Proper Color Table
-* show preop Targets in Red SliceView
-* add Output Directory? 
-* Add Measure-Needle-Tip Function 2D & 3D
-* Add Save Function
-* Add Re-Registration Function
-* Add automatic window tool for „Load Preop data“
-* Set initial transform BSpline
+* ADD: Visualization modes in evaluation section √
+* ADD: show PREOP + INTRAOP slice annotations √
+* ADD: Log-Feature
+* ADD: Label Segmentation Mode
+* ENH: Set Proper Color Table
+* ENH: show preop Targets in Red SliceView during evaluation
+* ADD: Set Output Directory? 
+* ADD: Measure-Needle-Tip Function 2D & 3D
+* ADD: Save Function
+* ADD: Re-Registration functionality
+* ADD: automatic window tool for „Load Preop data“
+* ENH: Set initial transform BSpline
 * ENH: storescp should initialize with startTimer()
+* ENH: Set path relative
 

@@ -14,4 +14,5 @@ This is the RegBx wiki
 * Add Re-Registration Function
 * Add automatic window tool for „Load Preop data“
 * Set initial transform BSpline
+* ENH: storescp should initialize with startTimer()
 

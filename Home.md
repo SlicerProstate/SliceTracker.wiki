@@ -13,6 +13,8 @@ This is the RegBx wiki.
 * ADD: Re-Registration functionality
 * ADD: automatic window tool for „Load Preop data“ would be nice
 * ENH: storescp should initialize with startTimer()
+
+* ENH: clean up the code (currently working on)
 * ADD: show PREOP + INTRAOP slice annotations (currently working on)
 * ADD: Visualization modes in evaluation section √
 * ENH: Set icon paths relative √

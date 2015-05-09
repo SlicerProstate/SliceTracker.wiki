@@ -13,6 +13,7 @@ This is the RegBx wiki.
 * ADD: Re-Registration functionality
 * ADD: automatic window tool for „Load Preop data“ would be nice
 * ENH: storescp should initialize with startTimer()
+* ENH: cross plattform check
 
 ###  Currently working on
 * ENH: clean up the code 

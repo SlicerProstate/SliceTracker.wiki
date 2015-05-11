@@ -8,7 +8,6 @@ This is the RegBx wiki.
 * ENH: Set Proper Color Table
 * ENH: show preop Targets in Red SliceView during evaluation
 * ADD: Should an output directory be set explicitely?
-* ADD: Measure-Needle-Tip Function 2D & 3D
 * ADD: Save Function
 * ADD: Re-Registration functionality
 * ADD: automatic window tool for „Load Preop data“ would be nice
@@ -19,6 +18,7 @@ This is the RegBx wiki.
 * ENH: notify user that connection to client is estabilshed (using echo cmd)
 
 ###  Currently working on
+* ADD: Measure-Needle-Tip Function 2D & 3D
 * ENH: clean up the code 
 * ADD: show PREOP + INTRAOP slice annotations
 

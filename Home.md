@@ -14,8 +14,9 @@ This is the RegBx wiki.
 * ENH: storescp should initialize with startTimer()
 * ENH: cross plattform check
 * ENH: use PCampReview folder structure as input for preop data
-* ENH: deal with more than one patient in intraop folder
-* ENH: notify user that connection to client is estabilshed (using echo cmd)
+* ADD: deal with more than one patient in intraop folder
+* ADD: notify user that connection to client is estabilshed (using echo cmd)
+* ADD: write self-test function
 
 ###  Currently working on
 * ADD: Measure-Needle-Tip Function 2D & 3D

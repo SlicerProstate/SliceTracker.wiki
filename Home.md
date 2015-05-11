@@ -14,6 +14,9 @@ This is the RegBx wiki.
 * ADD: automatic window tool for „Load Preop data“ would be nice
 * ENH: storescp should initialize with startTimer()
 * ENH: cross plattform check
+* ENH: use PCampReview folder structure as input for preop data
+* ENH: deal with more than one patient in intraop folder
+* ENH: notify user that connection to client is estabilshed (using echo cmd)
 
 ###  Currently working on
 * ENH: clean up the code 

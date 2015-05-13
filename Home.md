@@ -2,6 +2,7 @@ This is the RegBx wiki.
 
 ###  Remaining TODOS
 
+* ENH: Automatic check, if VolumeClipWithModel Extension is installed, and warn user if not
 * ENH: Add Icons to cmake file
 * ADD: Log-Feature
 * ADD: Label Segmentation Mode

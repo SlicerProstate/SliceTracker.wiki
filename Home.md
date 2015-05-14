@@ -5,6 +5,7 @@ This is the RegBx wiki.
 * Separate logic from GUI
 * test data in a pre-defined location; include README with basic instructions for someone to test the module
 * use module.path
+* see http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide
 
 ###  Remaining TODOS
 

@@ -7,8 +7,6 @@ This is the RegBx wiki.
 
 ###  Remaining TODOS
 
-* ENH: Add Icons to cmake file
- * see for example https://github.com/SlicerProstate/SlicerProstate/blob/master/DistanceMapBasedRegistration/CMakeLists.txt
 * ADD: Log-Feature
  * use standard logging feature to save with timestamps, measure processing time as post-processing step of log analysis
 * ADD: Label Segmentation Mode
@@ -46,6 +44,7 @@ After functional:
 ###  Done
 * ADD: Visualization modes in evaluation section √
 * ENH: Set icon paths relative √
+* ENH: Add Icons to cmake file √
 
 * ENH: Automatic check, if VolumeClipExtension is installed, and warn user if not
  * initialize module.dependencies

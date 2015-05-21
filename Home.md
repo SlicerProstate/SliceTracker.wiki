@@ -9,8 +9,6 @@ This is the RegBx wiki.
 
 * ADD: Log-Feature
  * use standard logging feature to save with timestamps, measure processing time as post-processing step of log analysis
-* ADD: Label Segmentation Mode
- * AF: not a major concern
 * ENH: Set Proper Color Table
  * use this color table: https://github.com/fedorov/PCampReview/tree/master/Resources/Colors
  * code to initialize https://github.com/fedorov/PCampReview/blob/master/PCampReview.py#L544-L560
@@ -38,8 +36,7 @@ After functional:
 
 ###  Currently working on
 * ADD: Measure-Needle-Tip Function 2D & 3D
-* ENH: clean up the code 
-* ADD: show PREOP + INTRAOP slice annotations
+
 
 ###  Done
 * ADD: Visualization modes in evaluation section √
@@ -50,3 +47,9 @@ After functional:
  * -> user is not warned, module is simply not appearing
 * use module.path √
 * test data in a pre-defined location; include README with basic instructions for someone to test the module
+* ADD: Label Segmentation Mode
+* ADD: show PREOP + INTRAOP slice annotations
+
+###  Problems
+* ADD: Label Segmentation Mode
+* * using the draw tool in the editorLib. The functinality seems to work, but the cursor is not changing its visual appearance and i could not find how to turn it back to DefaultTool. 

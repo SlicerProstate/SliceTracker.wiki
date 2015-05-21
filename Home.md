@@ -9,9 +9,7 @@ This is the RegBx wiki.
 
 * ADD: Log-Feature
  * use standard logging feature to save with timestamps, measure processing time as post-processing step of log analysis
-* ENH: Set Proper Color Table
- * use this color table: https://github.com/fedorov/PCampReview/tree/master/Resources/Colors
- * code to initialize https://github.com/fedorov/PCampReview/blob/master/PCampReview.py#L544-L560
+
 * ENH: show preop Targets in Red SliceView during evaluation
  * Must have: consider showing preop and intraop before registration at the position of the target
  * Nice to have: add event handler to the slider position to update intraop/preop when another one position is changed
@@ -36,7 +34,9 @@ After functional:
 
 ###  Currently working on
 * ADD: Measure-Needle-Tip Function 2D & 3D
-
+* ENH: Set Proper Color Table
+ * use this color table: https://github.com/fedorov/PCampReview/tree/master/Resources/Colors
+ * code to initialize https://github.com/fedorov/PCampReview/blob/master/PCampReview.py#L544-L560
 
 ###  Done
 * ADD: Visualization modes in evaluation section √

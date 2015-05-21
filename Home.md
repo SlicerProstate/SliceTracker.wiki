@@ -34,9 +34,9 @@ After functional:
 
 ###  Currently working on
 * ADD: Measure-Needle-Tip Function 2D & 3D
-* ENH: Set Proper Color Table
- * use this color table: https://github.com/fedorov/PCampReview/tree/master/Resources/Colors
- * code to initialize https://github.com/fedorov/PCampReview/blob/master/PCampReview.py#L544-L560
+
+
+
 
 ###  Done
 * ADD: Visualization modes in evaluation section √
@@ -53,3 +53,8 @@ After functional:
 ###  Problems
 * ADD: Label Segmentation Mode
 * * using the draw tool in the editorLib. The functinality seems to work, but the cursor is not changing its visual appearance and i could not find how to turn it back to DefaultTool. 
+
+* ENH: Set Proper Color Table
+ * use this color table: https://github.com/fedorov/PCampReview/tree/master/Resources/Colors
+ * code to initialize https://github.com/fedorov/PCampReview/blob/master/PCampReview.py#L544-L560
+ * discovered a strange problem: when labelValue is set to 1 (and only if ==1), every voxel in the volume is segmented   params = {'sampleDistance': 0.1, 'labelValue': 5, 'InputVolume' : inputVolume.GetID(), 'surface' : clippingModel.GetID(), 'OutputVolume' : outputLabelMap.GetID()}

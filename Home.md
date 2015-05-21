@@ -34,7 +34,7 @@ After functional:
 
 ###  Currently working on
 * ADD: Measure-Needle-Tip Function 2D & 3D
-
+* ADD: Label Segmentation Mode
 
 
 

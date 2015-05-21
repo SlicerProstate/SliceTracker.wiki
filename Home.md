@@ -3,7 +3,7 @@ This is the RegBx wiki.
 ### Code review general comments
 
 * Separate logic from GUI
-* test data in a pre-defined location; include README with basic instructions for someone to test the module
+* use guidelines http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide
 
 ###  Remaining TODOS
 
@@ -45,10 +45,8 @@ After functional:
 * ADD: Visualization modes in evaluation section √
 * ENH: Set icon paths relative √
 * ENH: Add Icons to cmake file √
-
-* ENH: Automatic check, if VolumeClipExtension is installed, and warn user if not
+* ENH: Automatic check, if VolumeClipExtension is installed, and warn user if not √
  * initialize module.dependencies
- * -> user is not warned, module is simply not appearing, check function needed?
-* use module.path
- * see http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide
- * -> module.path returns ~/Registration/RegistrationModule/RegistrationModule.py', which is why I am using modulePath = slicer.modules.registrationmodule.path.replace("RegistrationModule.py","")
+ * -> user is not warned, module is simply not appearing
+* use module.path √
+* test data in a pre-defined location; include README with basic instructions for someone to test the module

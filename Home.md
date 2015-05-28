@@ -22,6 +22,7 @@ This is the RegBx wiki.
 
 After functional:
 
+* ENH: design GUI
 * ENH: cross plattform check
 * ADD: write self-test function
 

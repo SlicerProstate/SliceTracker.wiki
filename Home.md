@@ -1,8 +1,5 @@
 This is the RegBx wiki.
 
-### Code review general comments
-
-
 ###  Remaining TODOS
 
 

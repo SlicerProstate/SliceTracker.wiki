@@ -24,12 +24,12 @@ After functional:
 * ADD: write self-test function
 
 ###  Currently working on
-* Separate logic from GUI
 * use guidelines http://wiki.slicer.org/slicerWiki/index.php/Documentation/Nightly/Developers/Style_Guide
 * ADD: Log-Feature
  * use standard logging feature to save with timestamps, measure processing time as post-processing step of log analysis
 
 ###  Done
+
 * ADD: Visualization modes in evaluation section √
 * ENH: Set icon paths relative √
 * ENH: Add Icons to cmake file √
@@ -45,7 +45,7 @@ After functional:
 * ADD: deal with more than one patient in intraop folder
  * look only for the data that matches the patient selected in the 1st step, if mismatch with the incoming data - warn the user  √
  * make sure the module can handle existing data in the intraop folder (in case software started after data is received, or restarted after crash)  √
-
+* ENH: Separate logic from GUI √
 
 ###  Problems
 

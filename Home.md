@@ -6,16 +6,14 @@ This is the RegBx wiki.
 * ENH: show preop Targets in Red SliceView during evaluation
  * Must have: consider showing preop and intraop before registration at the position of the target
  * Nice to have: add event handler to the slider position to update intraop/preop when another one position is changed
-* ADD: Should an output directory be set explicitly?
- * use PCampReview directory structure but allow user to change if needed
-* ADD: Save Function
 * ADD: Re-Registration functionality
-* ADD: automatic window tool for „Load Preop data“ would be nice
 * ENH: storescp should initialize with startTimer()
  * see Modules/Scripted/DICOMLib/DICOMProcesses.py line 115
- * ADD: notify user that connection to client is estabilshed (using echoscu DCMTK tool)
-* ENH: use PCampReview folder structure as input for preop data
+ * notify user that connection to client is estabilshed (using echoscu DCMTK tool)
+
+* ENH: INPUT: use PCampReview folder structure as input for preop data
  * AF: provide example
+* ADD: OUPUT: save files in PCampReview folder structure
 
 After functional:
 

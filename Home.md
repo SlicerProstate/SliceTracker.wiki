@@ -3,10 +3,6 @@ This is the RegBx wiki.
 ###  Remaining TODOS
 
 
-* ENH: show preop Targets in Red SliceView during evaluation
- * Must have: consider showing preop and intraop before registration at the position of the target
- * Nice to have: add event handler to the slider position to update intraop/preop when another one position is changed
-* ADD: Re-Registration functionality
 * ENH: storescp should initialize with startTimer()
  * see Modules/Scripted/DICOMLib/DICOMProcesses.py line 115
  * notify user that connection to client is estabilshed (using echoscu DCMTK tool)
@@ -16,7 +12,6 @@ This is the RegBx wiki.
 
 After functional:
 
-* ENH: design GUI
 * ENH: cross plattform check
 * ADD: write self-test function
 
@@ -43,6 +38,10 @@ After functional:
  * look only for the data that matches the patient selected in the 1st step, if mismatch with the incoming data - warn the user  √
  * make sure the module can handle existing data in the intraop folder (in case software started after data is received, or restarted after crash)  √
 * ENH: Separate logic from GUI √
+* ENH: show preop Targets in Red SliceView during evaluation √
+ * Must have: consider showing preop and intraop before registration at the position of the target √
+ * Nice to have: add event handler to the slider position to update intraop/preop when another one position is changed
+* ADD: Re-Registration functionality
 
 ###  Problems
 

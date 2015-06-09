@@ -13,7 +13,7 @@ This is the RegBx wiki.
 After functional:
 
 * ENH: cross plattform check
-* ENH: additional "cancel" button for QuickMode
+* ENH: additional "cancel" button for QuickMode, grey Buttons forward and backward if there is no fiducial 
 * ADD: write self-test function
 
 ###  Currently working on

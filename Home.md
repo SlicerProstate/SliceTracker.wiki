@@ -6,8 +6,6 @@ This is the SliceTracker wiki.
 * ENH: storescp should initialize with startTimer()
  * see Modules/Scripted/DICOMLib/DICOMProcesses.py line 115
  * notify user that connection to client is estabilshed (using echoscu DCMTK tool)
-* ENH: INPUT: use PCampReview folder structure as input for preop data
- * AF: provide example
 
 After functional:
 

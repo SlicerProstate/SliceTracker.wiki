@@ -8,7 +8,6 @@ This is the SliceTracker wiki.
  * notify user that connection to client is estabilshed (using echoscu DCMTK tool)
 * ENH: INPUT: use PCampReview folder structure as input for preop data
  * AF: provide example
-* ADD: OUPUT: save files in PCampReview folder structure
 
 After functional:
 

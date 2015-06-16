@@ -2,11 +2,6 @@ This is the SliceTracker wiki.
 
 ###  Remaining TODOS
 
-
-* ENH: storescp should initialize with startTimer()
- * see Modules/Scripted/DICOMLib/DICOMProcesses.py line 115
- * notify user that connection to client is estabilshed (using echoscu DCMTK tool)
-
 After functional:
 
 * ENH: cross plattform check

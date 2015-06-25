@@ -5,7 +5,7 @@ This is the SliceTracker wiki.
 After functional:
 
 * ENH: cross plattform check
-* ENH: additional "cancel" button for QuickMode, grey Buttons forward and backward if there is no fiducial 
+* ENH: additional "cancel" button for QuickMode
 * ADD: write self-test function
 
 ###  Currently working on

@@ -23,6 +23,7 @@ The following formatting is used:
 * Cover Prostate model: {seriesNumber}-{seriesName}-MODEL.nrrd
 * Preop Targets: PreopTargets.fcsv
 * ZFrame Transform: ZFrameTransform.h5
+* Approved targets: {seriesNumber}-APPROVED-TARGETS-{registrationType}.fcsv
 * Targets: {seriesNumber}-TARGETS-{registrationType}.fcsv
 * Transforms: {seriesNumber}-TRANSFORM-{registrationType}.fcsv
 * CMD parameters: {resultName}-CMD-PARAMETERS.txt

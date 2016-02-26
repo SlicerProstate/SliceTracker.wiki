@@ -1,0 +1,33 @@
+During usage of SliceTracker the following data is saved:
+
+### Saved Data
+* Approved ZFrame transformation
+* Preop targets
+* Bias corrected volume (if bias correction has been executed)
+* Cover Prostate label (segmentation of the prostate)
+* Cover Prostate model (surface model which is the result of the VolumeClip module)
+* Registration Results:
+  * rigid, bSpline targets (affine if exist)
+  * rigid, bSpline transformations (affine if exist)
+  * registration CMD parameters
+
+### Filename conventions
+
+All characters ": ", " ", ":", "/" are replaced with "-" to prevent having unwanted characters in filenames.
+
+The following formatting is used:
+
+* Bias corrected volume: volume-PREOP-N4.nrrd
+* Cover Prostate label: {seriesNumber}-{seriesName}-LABEL.nrrd
+* Cover Prostate model: {seriesNumber}-{seriesName}-MODEL.nrrd
+* Preop Targets: PreopTargets.fcsv
+* ZFrame Transform: ZFrameTransform.h5
+* Targets: {seriesNumber}-TARGETS-{registrationType}.fcsv
+* Transforms: {seriesNumber}-TRANSFORM-{registrationType}.fcsv
+* CMD parameters: {resultName}-CMD-PARAMETERS.txt
+
+```
+resultName: {seriesNumber}-{seriesName}(_Retry_{number of retry})
+seriesNumber: extracted from DICOM tag '0020,0011'
+seriesName: extracted series description from DICOM tag '0008,103E' 
+```

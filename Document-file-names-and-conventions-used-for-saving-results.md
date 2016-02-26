@@ -7,6 +7,7 @@ During usage of SliceTracker the following data is saved:
 * Cover Prostate label (segmentation of the prostate)
 * Cover Prostate model (surface model which is the result of the VolumeClip module)
 * Registration Results:
+  * approved targets
   * rigid, bSpline targets (affine if exist)
   * rigid, bSpline transformations (affine if exist)
   * registration CMD parameters

@@ -1,3 +1,5 @@
+Also see [issue 108](https://github.com/SlicerProstate/SliceTracker/issues/108).
+
 During usage of SliceTracker the following data is saved:
 
 ### Saved Data

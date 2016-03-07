@@ -27,7 +27,7 @@ The following formatting is used:
 * ZFrame Transform: ZFrameTransform.h5
 * Approved targets: {seriesNumber}-APPROVED-TARGETS-{registrationType}.fcsv
 * Targets: {seriesNumber}-TARGETS-{registrationType}.fcsv
-* Transforms: {seriesNumber}-TRANSFORM-{registrationType}.fcsv
+* Transforms: {seriesNumber}-TRANSFORM-{registrationType}.h5
 * CMD parameters: {resultName}-CMD-PARAMETERS.txt
 
 ```

@@ -1,5 +1,9 @@
 ### Case377-20160321
 
+Reference image
+
+[[images/Reference.png]]
+
 #### Initialization results
 
 Slicer3
@@ -35,8 +39,11 @@ Slicer4
 
 Slicer3
 
+[[images/Slicer3-Bspline.png]]
+
 Slicer4
 
+[[images/Slicer4-Bspline.png]]
 
 #### Slicer3 log
 

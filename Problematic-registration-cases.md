@@ -376,6 +376,12 @@ Description: BRAINSFitIGT command line:
 
 #### Slicer4 log
 
+Command line:
+
+```
+slicer:0x7f96da72e1f0 --processinformationaddress 0x718a090 --fixedVolume slicer:0x2049380#vtkMRMLScalarVolumeNode2 --movingVolume slicer:0x2049380#vtkMRMLScalarVolumeNode1 --samplingPercentage 0.002 --splineGridSize 3,3,3 --outputVolume slicer:0x2049380#vtkMRMLScalarVolumeNode3 --initializeTransformMode useCenterOfROIAlign --useRigid --useAffine --useBSpline --maskProcessingMode ROI --fixedBinaryVolume slicer:0x2049380#vtkMRMLLabelMapVolumeNode1 --movingBinaryVolume slicer:0x2049380#vtkMRMLLabelMapVolumeNode2 --medianFilterSize 0,0,0 --removeIntensityOutliers 0 --outputVolumePixelType float --backgroundFillValue 0 --interpolationMode Linear --numberOfIterations 1500 --maximumStepLength 0.05 --minimumStepLength 0.001 --relaxationFactor 0.5 --translationScale 1000 --reproportionScale 1 --skewScale 1 --maxBSplineDisplacement 0 --fixedVolumeTimeIndex 0 --movingVolumeTimeIndex 0 --numberOfHistogramBins 50 --numberOfMatchPoints 10 --costMetric MMI --maskInferiorCutOffFromCenter 1000 --ROIAutoDilateSize 0 --ROIAutoClosingSize 9 --numberOfSamples 0 --failureExitCode -1 --numberOfThreads -1 --debugLevel 0 --costFunctionConvergenceFactor 2e+13 --projectedGradientTolerance 1e-05 --maximumNumberOfEvaluations 900 --maximumNumberOfCorrections 25 --metricSamplingStrategy Random
+```
+
 ```
 General Registration (BRAINS) standard output:
 

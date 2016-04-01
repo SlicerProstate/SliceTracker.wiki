@@ -1,3 +1,5 @@
+Also see notes from the cases: https://docs.google.com/document/d/1Zj4WgKUXvm98pAU66UiamUJz6oBKFrk_AYhHu0Yc_vg/edit?ts=56fd2bed
+
 ### Case377-20160321
 
 Reference image

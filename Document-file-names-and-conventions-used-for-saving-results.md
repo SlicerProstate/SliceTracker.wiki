@@ -26,7 +26,7 @@ The following formatting is used:
 * Preop Targets: PreopTargets.fcsv
 * ZFrame Transform: ZFrameTransform.h5
 * Approved targets: {seriesNumber}-APPROVED-TARGETS-{registrationType}.fcsv
-* Targets: {seriesNumber}-TARGETS-{registrationType}.fcsv
+* Targets: {seriesNumber}-TARGETS-{registrationType}(_Retry_{number of retry}).fcsv
 * Transforms: {seriesNumber}-TRANSFORM-{registrationType}.h5
 * CMD parameters: {resultName}-CMD-PARAMETERS.txt
 

@@ -12,6 +12,7 @@ During usage of SliceTracker the following data is saved:
   * approved targets
   * rigid, bSpline targets (affine if exist)
   * rigid, bSpline transformations (affine if exist)
+  * rigid, bSpline volumes (affine if exist)
   * registration CMD parameters
 
 ### Filename conventions
@@ -27,7 +28,8 @@ The following formatting is used:
 * ZFrame Transform: ZFrameTransform.h5
 * Approved targets: {seriesNumber}-APPROVED-TARGETS-{registrationType}.fcsv
 * Targets: {seriesNumber}-TARGETS-{registrationType}(_Retry_{number of retry}).fcsv
-* Transforms: {seriesNumber}-TRANSFORM-{registrationType}.h5
+* Transforms: {seriesNumber}-TRANSFORM-{registrationType}(_Retry_{number of retry}).h5
+* Volumes: {seriesNumber}-VOLUME-{registrationType}(_Retry_{number of retry}).h5
 * CMD parameters: {resultName}-CMD-PARAMETERS.txt
 
 ```

@@ -7,5 +7,5 @@ TODO
 
 
 ### Configuration File Structure
-
-TODO
+[ZFrame Registration]
+class: XYZ

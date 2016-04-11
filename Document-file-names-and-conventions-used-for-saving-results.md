@@ -38,7 +38,7 @@ seriesNumber: extracted from DICOM tag '0020,0011'
 seriesName: extracted series description from DICOM tag '0008,103E' 
 ```
 
-### saved JSON (continue/load case)
+### JSON results file (continue/load case)
 ```
 {
   "results": {

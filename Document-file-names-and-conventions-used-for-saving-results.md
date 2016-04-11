@@ -39,6 +39,9 @@ seriesName: extracted series description from DICOM tag '0008,103E'
 ```
 
 ### JSON results file (continue/load case)
+
+Note: Work in progress
+
 ```
 {
   "results": {

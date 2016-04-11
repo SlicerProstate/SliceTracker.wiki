@@ -39,4 +39,37 @@ seriesName: extracted series description from DICOM tag '0008,103E'
 ```
 
 ### saved JSON (continue/load case)
-TODO
+```
+{
+  "results": {
+    "3: AXIAL T2 COVER PROSTATE 3mm 0gap at iso": {
+      "status": "approved", 
+      "movingVolume": null, 
+      "suffix": "", 
+      "approvedRegistrationType": "bSpline", 
+      "fixedLabel": "3-AXIAL-T2-COVER-PROSTATE-3mm-0gap-at-iso-label.nrrd", 
+      "transforms": {
+        "bSpline": null, 
+        "affine": null, 
+        "rigid": null
+      }, 
+      "targets": {
+        "bSpline": "3-TARGETS-bSpline.fcsv", 
+        "affine": null, 
+        "rigid": null
+      }, 
+      "fixedVolume": "3-AXIAL-T2-COVER-PROSTATE-3mm-0gap-at-iso.nrrd", 
+      "volumes": {
+        "bSpline": null, 
+        "affine": null, 
+        "rigid": null
+      }, 
+      "score": 5, 
+      "originalTargets": "IntraopTargets.fcsv", 
+      "movingLabel": null
+    }
+  "usedPreopData": false, 
+  "VOLUME-PREOP-N4": null,
+  "zFrameTransform": "2-ZFrameTransform.h5"
+}
+```

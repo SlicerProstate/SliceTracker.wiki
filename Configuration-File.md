@@ -8,5 +8,13 @@
 ### Configuration File Structure
 ```
 [ZFrame Registration]
-class: XYZ
+class: OpenSourceZFrameRegistration
+
+[Series Descriptions]
+COVER_PROSTATE: COVER PROSTATE
+COVER_TEMPLATE: COVER TEMPLATE
+NEEDLE_IMAGE: GUIDANCE
+
+[Rating]
+Maximum_Score: 5
 ```

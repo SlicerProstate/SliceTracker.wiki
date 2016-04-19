@@ -4,6 +4,7 @@
 * expected SeriesDescription value for z-frame, cover prostate, needle confirmation images
 * maximum rating score
 * default color file
+* default json input/output file
 
 ### Configuration File Structure
 ```

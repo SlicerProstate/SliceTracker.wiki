@@ -20,5 +20,5 @@ NEEDLE_IMAGE: GUIDANCE
 Maximum_Score: 5
 
 [Color File]
-filename: mpReviewColors.csv
+Filename: mpReviewColors.csv
 ```

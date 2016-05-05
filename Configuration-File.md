@@ -17,6 +17,7 @@ NEEDLE_IMAGE: GUIDANCE
 
 [Rating]
 Maximum_Score: 5
+Enabled: False
 
 [Color File]
 Filename: mpReviewColors.csv

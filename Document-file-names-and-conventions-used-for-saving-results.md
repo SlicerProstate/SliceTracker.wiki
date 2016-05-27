@@ -73,6 +73,7 @@ Note: Work in progress
     }
   "usedPreopData": false, 
   "VOLUME-PREOP-N4": null,
-  "zFrameTransform": "2-ZFrameTransform.h5"
+  "zFrameTransform": "2-ZFrameTransform.h5",
+  "completed" : false
 }
 ```
